@@ -56,7 +56,7 @@ The pictures in `src/assets/images` are real travel frames copied into this proj
 | `seville.jpg` | Seville card. Unsplash, Plaza de España. |
 | `granada.jpg` | Granada card. Unsplash, the Alhambra, Jimmy Hu. |
 | `madrid.jpg` | Madrid card. Unsplash, Gran Vía, Alev Takil. |
-| `valencia.jpg` | Valencia card. Unsplash, an old-town street, Jimmy Hu. |
+| `barcelona.jpg` | Barcelona card. Unsplash, La Sagrada Família, Lawrence Krowdeed. |
 
 The city cards other than Lisbon are stock photos under the [Unsplash License](https://unsplash.com/license). Swap them for your own frames when you have them. `public/og.jpg` is a 1200×630 crop of the hero for link previews. Replace it when the hero photo changes.
 

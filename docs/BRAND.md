@@ -9,7 +9,7 @@ Living reference for voice, visual identity, and digital standards. Values on th
 **Name:** Top Bunk Travel  
 **Legal name:** Top Bunk Travel  
 
-**One-liner:** One pass. Vetted hostels. Your people.
+**One-liner:** One pass. Hand-picked hostels.
 
 **What we are:** A prepaid pass for a hand-picked network of hostels in Spain and Portugal. Travelers buy credits upfront and spend them over a year; each night costs 1–3 credits depending on city and season.
 
@@ -19,7 +19,7 @@ Living reference for voice, visual identity, and digital standards. Values on th
 - Community and trip-making, not just a booking confirmation.
 - Founding members get early access, founding pricing, and a voice in what we build.
 
-**Launch geography:** Spain and Portugal — Lisbon, Madrid, Porto, Seville, Granada, Valencia.
+**Launch geography:** Spain and Portugal — Lisbon, Madrid, Porto, Seville, Granada, Barcelona.
 
 ---
 
@@ -35,11 +35,11 @@ Living reference for voice, visual identity, and digital standards. Values on th
 
 ## 3. Positioning & key messages
 
-**Primary message:** One pass for vetted hostels — credits last a year.
+**Primary message:** One pass. Hand-picked hostels — credits last a year.
 
 **Supporting messages:**
 
-- Personally vetted; if we wouldn’t stay there, it’s not on the pass.
+- Hand-picked by us; if we wouldn’t stay there, it’s not on the pass.
 - Rebooking guarantee if a stay falls through.
 - **Starter Pass (example):** ~$150 for 10 credits (about 4–10 nights).
 - **Founding 500:** Bonus credit, free t-shirt, first access; price shared before public sale.
@@ -211,8 +211,8 @@ Load Gasoek One from Google Fonts (see `BaseLayout.astro`). For PDFs or slide de
 **Share copy defaults** (`site.share`):
 
 - **Title:** Top Bunk Travel  
-- **Description:** One prepaid pass for vetted hostels in Spain and Portugal. Founding 500 for early access.  
-- **Waitlist share line:** “Join the Founding 500 waitlist for Top Bunk — one pass for vetted hostels in Spain and Portugal.”
+- **Description:** One prepaid pass for hand-picked hostels in Spain and Portugal. Founding 500 for early access.  
+- **Waitlist share line:** “Join the Founding 500 waitlist for Top Bunk — one pass for hand-picked hostels in Spain and Portugal.”
 
 **OG image:** `/og.jpg` on the live domain (see deploy README).
 

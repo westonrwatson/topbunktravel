@@ -7,14 +7,14 @@ export const site = {
 	legalName: "Top Bunk Travel",
 	title: "Top Bunk Travel",
 	description:
-		"A prepaid pass for vetted hostels in Spain and Portugal. Credits last a year. Join the founding members, or list your hostel.",
+		"A prepaid pass for hand-picked hostels in Spain and Portugal. Credits last a year. Join the founding members, or list your hostel.",
 	share: {
 		title: "Top Bunk Travel",
 		description:
-			"One prepaid pass for vetted hostels in Spain and Portugal. Join the Founding 500 for early access and founding pricing.",
-		imageAlt: "Top Bunk Travel — a pass for vetted hostels in Spain and Portugal",
+			"One prepaid pass for hand-picked hostels in Spain and Portugal. Join the Founding 500 for early access and founding pricing.",
+		imageAlt: "Top Bunk Travel — a pass for hand-picked hostels in Spain and Portugal",
 		waitlistText:
-			"Join the Founding 500 waitlist for Top Bunk — one pass for vetted hostels in Spain and Portugal.",
+			"Join the Founding 500 waitlist for Top Bunk — one pass for hand-picked hostels in Spain and Portugal.",
 	},
 	contactEmail: "topbunktravel@gmail.com",
 	instagramUrl: "https://www.instagram.com/topbunktravel/",
@@ -44,7 +44,7 @@ export const site = {
 		title: "Why Top Bunk",
 		items: [
 			{
-				title: "Personally vetted",
+				title: "Hand-picked by us",
 				body: "Every hostel is visited and chosen by us. If we wouldn’t stay, it isn’t on the pass.",
 				shape: "circle",
 			},
@@ -76,6 +76,11 @@ export const site = {
 				alt: "Red-tiled rooftops spread across Lisbon in soft evening light.",
 			},
 			{
+				name: "Barcelona",
+				photo: "barcelona" as const,
+				alt: "La Sagrada Família in Barcelona, its sculptural stone facades and spires rising against the sky.",
+			},
+			{
 				name: "Madrid",
 				photo: "madrid" as const,
 				alt: "Ornate buildings along Gran Vía in Madrid, including the dark dome of the Metropolis building.",
@@ -94,11 +99,6 @@ export const site = {
 				name: "Granada",
 				photo: "granada" as const,
 				alt: "The stone towers of the Alhambra in Granada, with mountains behind them.",
-			},
-			{
-				name: "Valencia",
-				photo: "valencia" as const,
-				alt: "People walking a narrow old-town street in Valencia, between a stone wall and yellow balconied houses.",
 			},
 		],
 	},
@@ -125,7 +125,7 @@ export const site = {
 				{
 					name: "first_city",
 					legend: "Where would you go first?",
-					options: ["Lisbon", "Madrid", "Porto", "Seville", "Granada", "Valencia", "Not sure yet"],
+					options: ["Lisbon", "Madrid", "Porto", "Seville", "Granada", "Barcelona", "Not sure yet"],
 					otherValue: "",
 					otherName: "",
 					otherLabel: "",
@@ -227,7 +227,7 @@ export const site = {
 			},
 			{
 				q: "Where can I use it first?",
-				a: "You can book stays in Lisbon, Madrid, Porto, Seville, Granada, and Valencia, at hostels we’ve visited and vetted ourselves.",
+				a: "You can book stays in Lisbon, Madrid, Porto, Seville, Granada, and Barcelona, at hostels we’ve visited and hand-picked ourselves.",
 			},
 			{
 				q: "How much will it cost?",
