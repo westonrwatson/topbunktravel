@@ -5,7 +5,7 @@
 export const site = {
 	name: "Top Bunk Travel",
 	legalName: "Top Bunk Travel",
-	title: "Top Bunk Travel | One pass. Vetted hostels. Your people.",
+	title: "Top Bunk Travel",
 	description:
 		"A prepaid pass for vetted hostels in Spain and Portugal. Credits last a year. Join the founding members, or list your hostel.",
 	share: {
